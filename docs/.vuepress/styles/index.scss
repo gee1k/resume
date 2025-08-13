@@ -1,0 +1,122 @@
+:root {
+  scroll-behavior: smooth;
+
+  --font-family: menlo, -apple-system, 'BlinkMacSystemFont', 'Segoe UI', roboto, oxygen, ubuntu,
+    cantarell, 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+
+  --vp-c-accent: #4688F1;
+  --vp-c-text: #161F28;
+}
+
+ul, p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.vp-theme-container.no-navbar [vp-content] h1, .vp-theme-container.no-navbar [vp-content] h2, .vp-theme-container.no-navbar [vp-content] h3, .vp-theme-container.no-navbar [vp-content] h4, .vp-theme-container.no-navbar [vp-content] h5, .vp-theme-container.no-navbar [vp-content] h6 {
+  margin-top: 0;
+  font-weight: 600;
+
+  a {
+    font-weight: 600;
+  }
+}
+
+.vp-page [vp-content] {
+  padding-top: 2em;
+  font-size: 13px;
+
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    h1 {
+      margin: 0;
+    }
+
+    ul {
+      font-size: 12px;
+      font-weight: normal;
+      margin: 0;
+      padding: 0;
+      line-height: 1.7;
+      list-style-type: disc;
+
+      li {
+        display: flex;
+        flex-wrap: nowrap;
+
+        span {
+          width: 5em;
+          text-align: right;
+        }
+
+        span::after {
+          content: ':';
+          margin: 0 0.25em;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .head {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 1em;
+      padding-bottom: 1em;
+    }
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  h2 {
+    font-size: 1.35em;
+    margin-bottom: 0.6em;
+    padding-bottom: 0;
+    display: flex;
+    border: none;
+    align-items: baseline;
+
+    &:not(:first-of-type) {
+      margin-top: 1em;
+    }
+
+    &::after {
+      content: '';
+      flex: 1;
+      border-bottom: 2px dashed var(--vp-c-gutter, #ddd);
+      margin-left: 10px;
+    }
+  }
+
+  h3 {
+    font-size: 1.1em;
+    margin-bottom: 0.6em;
+  }
+
+  hr {
+    border-style: dashed;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  .role {
+    font-size: 0.85em;
+    text-align: left;
+  }
+
+  .right {
+    float: right;
+    font-size: 0.9em;
+    text-align: right;
+    font-weight: normal;
+    font-style: italic;
+  }
+
+}

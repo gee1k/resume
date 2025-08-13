@@ -1,0 +1,5 @@
+**/node_modules/
+**/.DS_Store
+**/.vuepress/.temp
+**/.vuepress/.cache
+**/.vuepress/dist
